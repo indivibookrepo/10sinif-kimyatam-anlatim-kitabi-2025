@@ -1,0 +1,1 @@
+# 10sinif-kimyatam-anlatim-kitabi-2025
